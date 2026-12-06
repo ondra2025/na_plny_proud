@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Na plny proud//2027//CS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:race-2027-05-08-Kosmonosy@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270508T100000
+DTEND;TZID=Europe/Prague:20270508T160000
+SUMMARY:🏁 Závod Kosmonosy (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Kosmonosy
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Kosmonosy (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-05-15-Pěnčín@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270515T100000
+DTEND;TZID=Europe/Prague:20270515T160000
+SUMMARY:🏁 Závod Pěnčín (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Pěnčín
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Pěnčín (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-05-22-Bechov@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270522T100000
+DTEND;TZID=Europe/Prague:20270522T160000
+SUMMARY:🏁 Závod Bechov (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Bechov
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Bechov (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-05-23-Libuň@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270523T100000
+DTEND;TZID=Europe/Prague:20270523T160000
+SUMMARY:🏁 Závod Libuň (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Libuň
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Libuň (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-05-29-Radimovice@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270529T100000
+DTEND;TZID=Europe/Prague:20270529T160000
+SUMMARY:🏁 Závod Radimovice (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Radimovice
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Radimovice (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-06-05-Sychrov@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270605T100000
+DTEND;TZID=Europe/Prague:20270605T160000
+SUMMARY:🏁 Závod Sychrov (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Sychrov
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Sychrov (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-06-26-KrásnáVes@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270626T100000
+DTEND;TZID=Europe/Prague:20270626T160000
+SUMMARY:🏁 Závod Krásná Ves (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Krásná Ves
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Krásná Ves (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-07-24-Dubenec@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270724T100000
+DTEND;TZID=Europe/Prague:20270724T160000
+SUMMARY:🏁 Závod Dubenec (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Dubenec
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Dubenec (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-08-14-Tatobity@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270814T100000
+DTEND;TZID=Europe/Prague:20270814T160000
+SUMMARY:🏁 Závod Tatobity (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Tatobity
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Tatobity (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-08-15-MaláSkála@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270815T100000
+DTEND;TZID=Europe/Prague:20270815T160000
+SUMMARY:🏁 Závod Malá Skála (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Malá Skála
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Malá Skála (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-08-21-Jirkov@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270821T100000
+DTEND;TZID=Europe/Prague:20270821T160000
+SUMMARY:🏁 Závod Jirkov (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Jirkov
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Jirkov (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-08-22-Dneboh@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270822T100000
+DTEND;TZID=Europe/Prague:20270822T160000
+SUMMARY:🏁 Závod Dneboh (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Dneboh
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Dneboh (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-09-11-Tanvald@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270911T090000
+DTEND;TZID=Europe/Prague:20270911T150000
+SUMMARY:🏁 Závod Tanvald (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Tanvald
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Tanvald (předběžně)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-09-18-Košťálov@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270918T100000
+DTEND;TZID=Europe/Prague:20270918T160000
+SUMMARY:🏁 Závod Košťálov (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Košťálov
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Košťálov (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:race-2027-09-25-Ploukonice@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270925T100000
+DTEND;TZID=Europe/Prague:20270925T160000
+SUMMARY:🏁 Závod Ploukonice (předběžně)
+DESCRIPTION:Předběžný termín – ověř u pořadatele. Rozcvička MOB 
+ 08\\, snídaně 2–3 h před startem.
+LOCATION:Ploukonice
+CATEGORIES:Závod
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 Závod Ploukonice (předběžně)
+TRIGGER:-PT16H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

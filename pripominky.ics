@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Na plny proud//2027//CS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:plan-sunday@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20261227T193000
+DTEND;TZID=Europe/Prague:20261227T194000
+SUMMARY:📋 Chceš si naplánovat příští týden?
+DESCRIPTION:Otevři Na plný proud → Naplánovat podle vzoru. Nic není p
+ ovinné.
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20271031T235959Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📋 Chceš si naplánovat příští týden?
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P1@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20261201T090000
+DTEND;TZID=Europe/Prague:20261201T091500
+SUMMARY:🌱 Nové období: Zimní základ
+DESCRIPTION:Budování síly\, postupné rozjetí sprintů\, základní ply
+ ometrie\, pohodová kondice.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Zimní základ
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P2@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270201T090000
+DTEND;TZID=Europe/Prague:20270201T091500
+SUMMARY:🌱 Nové období: Síla a výbušnost
+DESCRIPTION:Maximální síla\, víc výbušnosti\, náročnější sprinty
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Síla a výbušnost
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P3@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270301T090000
+DTEND;TZID=Europe/Prague:20270301T091500
+SUMMARY:🌱 Nové období: Rychlost
+DESCRIPTION:Výbušnost\, akcelerace\, maximální rychlost\; síla se prop
+ ojuje s rychlostí.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Rychlost
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P4@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270401T090000
+DTEND;TZID=Europe/Prague:20270401T091500
+SUMMARY:🌱 Nové období: Předzávodní ladění
+DESCRIPTION:Méně objemu\, stejná intenzita. Týmové tréninky\, rychlos
+ tní vytrvalost 60–80 m.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Předzávodní ladění
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P5@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270501T090000
+DTEND;TZID=Europe/Prague:20270501T091500
+SUMMARY:🌱 Nové období: Závody – jaro
+DESCRIPTION:Závodní forma. Udržet sílu a rychlost\, hlavně být čerst
+ vá.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Závody – jaro
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P6@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270607T090000
+DTEND;TZID=Europe/Prague:20270607T091500
+SUMMARY:🌱 Nové období: Letní blok
+DESCRIPTION:Delší mezery mezi závody (26. 6.\, 24. 7.) – prostor pro k
+ rátký obnovovací blok síly a rychlosti.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Letní blok
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P7@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270809T090000
+DTEND;TZID=Europe/Prague:20270809T091500
+SUMMARY:🌱 Nové období: Závody – léto a podzim
+DESCRIPTION:Nahuštěné víkendy (14.–15. 8.\, 21.–22. 8.). Omezit nad
+ bytečnou únavu\, hodně regenerace.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Závody – léto a podzim
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:phase-P8@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270927T090000
+DTEND;TZID=Europe/Prague:20270927T091500
+SUMMARY:🌱 Nové období: Odpočinek
+DESCRIPTION:Sport podle chuti. Odpočinout hlavě i tělu\, ohlédnout se z
+ a sezonou.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌱 Nové období: Odpočinek
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2026-12-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20261231T190000
+DTEND;TZID=Europe/Prague:20261231T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-01-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270131T190000
+DTEND;TZID=Europe/Prague:20270131T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-02-28@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270228T190000
+DTEND;TZID=Europe/Prague:20270228T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-03-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270331T190000
+DTEND;TZID=Europe/Prague:20270331T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-04-30@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270430T190000
+DTEND;TZID=Europe/Prague:20270430T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-05-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270531T190000
+DTEND;TZID=Europe/Prague:20270531T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-06-30@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270630T190000
+DTEND;TZID=Europe/Prague:20270630T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-07-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270731T190000
+DTEND;TZID=Europe/Prague:20270731T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-08-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270831T190000
+DTEND;TZID=Europe/Prague:20270831T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-09-30@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20270930T190000
+DTEND;TZID=Europe/Prague:20270930T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-2027-10-31@naplnyproud
+DTSTAMP:20261206T132840Z
+DTSTART;TZID=Europe/Prague:20271031T190000
+DTEND;TZID=Europe/Prague:20271031T191000
+SUMMARY:🪞 Ohlédnutí za měsícem (volitelné)
+DESCRIPTION:Co se povedlo? Co bavilo? Čemu se chci věnovat?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪞 Ohlédnutí za měsícem (volitelné)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

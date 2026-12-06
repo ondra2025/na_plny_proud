@@ -1,0 +1,30 @@
+// Ověřené zdroje: stránky existují a pocházejí od uvedeného autora (kontrola 6. 12. 2026).
+// Videa na těchto stránkách nebyla přehrávána – jde o ověření zdroje, ne každého záběru.
+window.SRC = {
+  SU_HB:   ["Squat University – high-bar dřep (text, fotky, video)", "https://squatuniversity.com/2016/03/18/how-to-perfect-the-high-bar-back-squat-2/"],
+  SU_FS:   ["Squat University – front squat (text, fotky, video)", "https://squatuniversity.com/2016/04/07/how-to-perfect-the-front-squat/"],
+  SU_MG3:  ["Squat University – McGill Big 3 (bird dog, side plank, curl-up)", "https://squatuniversity.com/2018/06/21/the-mcgill-big-3-for-core-stability/"],
+  JMU_SQ:  ["James Madison Univ. (CSCCa) – dřep, sada videí", "https://educ.jmu.edu/~strength/CSCCA/CSCCa_ex_tech_Squat.htm"],
+  JMU_DL:  ["James Madison Univ. (CSCCa) – mrtvý tah, videa", "https://educ.jmu.edu/~strength/CSCCA/CSCCa_ex_tech_Conv_Deadlift.htm"],
+  NSCA_SQ: ["NSCA – video: technika dřepu", "https://www.nsca.com/education/videos/bridge-series/bridge-optimizing-squat-technique/"],
+  NSCA_RDL:["NSCA – Rumunský mrtvý tah (Exercise Technique Manual)", "https://www.nsca.com/education/articles/kinetic-select/romanian-deadlift-rdl/"],
+  NSCA_DL: ["NSCA – video: technika mrtvého tahu", "https://www.nsca.com/education/videos/exercise-technique-deadlift"],
+  NSCA_ROW:["NSCA – video: přítah jednoručky v předklonu", "https://www.nsca.com/education/videos/exercise-technique-bent-over-rowsingle-arm"],
+  SUS_TB:  ["University of Sussex – trap bar deadlift (návod)", "https://www.sussex.ac.uk/sport/documents/trap-bar-deadlift.pdf"],
+  E3_NORD: ["E3 Rehab – Nordic hamstring curl (článek s videem)", "https://e3rehab.com/how-to-perform-nordic-hamstring-curls/"],
+  E3_CALF: ["E3 Rehab – trénink lýtek (stoj i sed)", "https://e3rehab.com/how-to-grow-your-calves/"],
+  UC_NORD: ["University of Calgary SHRED – Nordic curl (video)", "https://ucalgary.ca/shred-injuries/all-sports/soccer/nordic-hamstring-curl"],
+  UC_ASKIP:["University of Calgary SHRED – A-skip (video)", "https://ucalgary.ca/shred-injuries/all-sports/soccer/a-skips"],
+  UC_HOP:  ["University of Calgary SHRED – jednonohé poskoky do stran (video)", "https://ucalgary.ca/shred-injuries/all-sports/basketball/single-leg-hops-over-line-side-side"],
+  VALD_NH: ["VALD / A. Natera – 10 progresí Nordic curlu (PDF)", "https://resources.vald.com/hubfs/VALD%20Cheat%20Sheets%20(Resource)/Nordic_Hamstring_Progressions_Natera.pdf"],
+  HT_SCJ:  ["Contreras a kol. – Barbell hip thrust (Strength & Cond. Journal, PDF)", "https://www.lookgreatnaked.com/articles/barbell_hip_thrust.pdf"],
+  ALTIS_V: ["ALTIS – A-march / A-skip / A-run (video)", "https://www.youtube.com/watch?v=aGenN54Xwgc"],
+  ALTIS:   ["ALTIS – volné video průvodce (rozcvičení, skoky)", "https://altis.world/free-video-guides/"],
+  SF_WALL: ["SimpliFaster – Wall drills that work (videa)", "https://simplifaster.com/articles/wall-drills-that-work-speed/"],
+  SF_DRILL:["SimpliFaster – Top six drills with a purpose", "https://simplifaster.com/articles/top-speed-drills/"],
+  UCLA_ACC:["UCLA Health – technika akcelerace, falling start", "https://uclahealth.org/programs/sports-performance/resources/stay-home-resources/movement-series/speed-and-agility-exercise-technique"],
+  PG_KTW:  ["Prehab Guys – Knee to wall (video)", "https://library.theprehabguys.com/vimeo-video/knee-to-wall-ankle-dorsiflexion-assessment"],
+  PP_WBLT: ["Physiopedia – Knee to wall / Weight-bearing lunge test", "https://www.physio-pedia.com/Weight-bearing_Lunge_Test"],
+  PG_SOL:  ["Prehab Guys – Bulgarian soleus raise (video)", "https://library.theprehabguys.com/vimeo-video/bulgarian-soleus-raise/"],
+  FR_META: ["Wiewelhove a kol. 2019 – metaanalýza foam rollingu (Front. Physiol.)", "https://www.frontiersin.org/articles/10.3389/fphys.2019.00376/full"]
+};
