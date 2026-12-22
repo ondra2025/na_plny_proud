@@ -112,3 +112,68 @@ steps:["Stůj na šířku ramen, medicinbal mezi nohama.","Rychle se zhoupni do 
 br:"Výdech při hodu.",err:["Hod jen rukama","Kulatá záda dole","Moc těžký míč"],
 dose:"3–4×3",rest:"60 s",rir:"Maximální úsilí",easy:"Lehčí míč",hard:"Hod + 5 m sprint",alt:["P05"],src:[]}
 );
+// POKROČILÁ PLYOMETRIE (úroveň III) – doplněk
+window.EX.push(
+{id:"P15",cz:"Jednonohé pogo",en:"Single-leg pogo hops",cat:"Plyometrie",area:["Lýtka a chodidla"],lvl:3,eq:"Nic",per:"Březen–sezona",
+mp:"Lýtko, Achillova šlacha",ms:"Svaly chodidla, stabilizátory kotníku",contacts:"1 odraz = 1 kontakt (počítej každou nohu zvlášť)",ready:"Bezbolestné obounožné pogo 2×15 a jednonohý výpon 15× bez potíží",
+purp:"Rychlé pružné odrazy z kotníku na jedné noze s co nejkratším kontaktem.",
+why:"Každý sprinterský krok je jednonohý pružný kontakt. Jednonohé pogo trénuje tuhost kotníku a Achillovky přesně v té podobě, ve které ji potřebuješ na trati.",
+steps:["Stůj na jedné noze, koleno téměř propnuté, druhá noha lehce pokrčená vzadu.","Poskakuj na místě jen z kotníku – nízko a rychle.","Kontakt přes přední část chodidla, pata se země skoro nedotkne.","Pánev drž rovně, koleno nad špičkou, paže v klidném rytmu.","Po sérii vyměň nohu."],
+br:"Plynule, nezadržuj dech.",err:["Ohýbání kolene – z odrazu se stává jednonohý dřep","Dlouhé, měkké kontakty","Propadání pánve na stranu volné nohy","Moc vysoké skoky na úkor rychlosti"],
+dose:"2–3×8–10 na nohu",rest:"60–90 s",rir:"Ukonči, když se kontakt prodlužuje",
+easy:"Obounožné pogo (P02), jednonohé pogo s dotykem ruky o zeď",hard:"Jednonohé pogo vpřed 10 m, jednonohé přeskoky čáry",alt:["P02","P12"],src:[]},
+
+{id:"P16",cz:"Trojskok z místa",en:"Standing triple jump (bound-bound-jump)",cat:"Plyometrie",area:["Dolní končetiny"],lvl:3,eq:"Dráha nebo tráva, pásmo",per:"Březen–duben, letní blok, i jako test",
+mp:"Hýždě, hamstringy, kvadricepsy",ms:"Lýtka, trup, flexory kyčle",contacts:"3 kontakty na pokus",ready:"Zvládnutý skok daleký z místa (P05) a bounding (P09) bez bolesti",
+purp:"Tři navazující horizontální odrazy: snožmo → jedna noha → druhá noha → dopad snožmo.",
+why:"Spojuje výbušný start s pružnými jednonohými odrazy – horizontální reaktivní síla, která se přímo přenáší do akcelerace. Dá se i měřit jako test.",
+steps:["Postav se snožmo za čáru, paže nahoře.","Švih paží dozadu a odraz snožmo vpřed – dopad na jednu nohu.","Z ní se hned odraz na druhou nohu (aktivní, ne dosednutí).","Z druhé nohy poslední odraz a dopad snožmo do podřepu.","Změř vzdálenost od čáry k patě, která je nejblíž."],
+br:"Výdech při každém odrazu.",err:["První skok příliš dlouhý – další dva se ‚zasekávají‘","Dopad daleko před tělem (brzdí)","Propadnutí kolene při jednonohém dopadu","Zařazení v únavě"],
+dose:"3–5 pokusů",rest:"2–3 min",rir:"Maximální úsilí, plná pauza",
+easy:"Dva navazující skoky daleké snožmo, kratší rytmus",hard:"Pětiskok z místa (5 odrazů)",alt:["P05","P09"],src:[]},
+
+{id:"P17",cz:"Jednonohé poskoky vpřed",en:"Single-leg hops for distance",cat:"Plyometrie",area:["Dolní končetiny"],lvl:3,eq:"Dráha nebo tráva",per:"Březen–sezona",
+mp:"Hýždě, kvadriceps, lýtko",ms:"Hamstringy, stabilizátory kolene a kyčle",contacts:"Každý dopad = 1 kontakt",ready:"Stabilní hop & stick (P08) 5× na každou nohu",
+purp:"Opakované odrazy vpřed na stejné noze – jednonohá síla, rychlost a kontrola dopadu.",
+why:"Vyrovnává rozdíly mezi nohama a učí odolávat velkým silám na jedné noze, jaké vznikají při maximálním sprintu.",
+steps:["Stůj na jedné noze, mírný předklon.","Odraz vpřed a dopadni na stejnou nohu.","Hned pokračuj dalším odrazem – 3 až 5 poskoků za sebou.","Volná noha a paže pomáhají švihem dopředu.","Poslední dopad ‚zapíchni‘ a vydrž 2 s."],
+br:"Rytmicky.",err:["Koleno padá dovnitř","Dopad na patu","Trup se naklání do strany","Příliš mnoho poskoků v řadě"],
+dose:"2–3×3–5 poskoků na nohu",rest:"90–120 s",rir:"Kvalita dopadu – ukonči při ztrátě kontroly",
+easy:"Jednotlivé poskoky s výdrží (P08)",hard:"Delší série 6–8, poskoky do mírného kopce",alt:["P08","P09"],src:["UC_HOP"]},
+
+{id:"P18",cz:"Laterální přeskoky překážky",en:"Lateral hurdle hops",cat:"Plyometrie",area:["Dolní končetiny","Kyčle a pánev"],lvl:3,eq:"Nízká překážka nebo kužel 15–30 cm",per:"Březen–sezona",
+mp:"Lýtka, kvadricepsy, hýždě",ms:"Adduktory, abduktory, stabilizátory kotníku",contacts:"1 přeskok = 1 kontakt",ready:"Zvládnuté laterální odrazy (P07) a přeskoky čáry (P12)",
+purp:"Rychlé snožné přeskoky do stran přes nízkou překážku s krátkým kontaktem.",
+why:"Trénuje reaktivní sílu a stabilitu kotníku ve směru, který běžný trénink skoro nezatěžuje. Pomáhá při běhu po nerovném terénu a se zátěží na boku.",
+steps:["Postav se bokem k nízké překážce.","Snožmo ji přeskoč do strany a hned zpět.","Kontakt krátký a pružný, kolena přitahuj nahoru.","Trup a pohled zůstávají směrem dopředu.","Drž stejný rytmus po celou sérii."],
+br:"Rytmicky.",err:["Dlouhé dosednutí mezi skoky","Kolena padají dovnitř","Moc vysoká překážka","Rotace trupu"],
+dose:"2–3×6–10 přeskoků",rest:"90–120 s",rir:"Krátký kontakt",
+easy:"Přeskoky čáry do stran (P12)",hard:"Vyšší překážka, jednonožmo (velmi pokročilé)",alt:["P12","P07"],src:[]},
+
+{id:"P19",cz:"Seskok do skoku dalekého",en:"Depth jump to broad jump",cat:"Plyometrie",area:["Dolní končetiny"],lvl:3,eq:"Bedna 20–40 cm, měkký povrch",per:"Volitelně březen–květen",
+mp:"Hýždě, kvadricepsy, lýtka",ms:"Hamstringy, trup",contacts:"1 kontakt s velmi vysokou intenzitou",ready:"Pokročilá úroveň: zvládnutý drop jump (P11) a skok daleký (P05). Ne povinné.",
+purp:"Seskok z bedny a okamžitý výbušný odraz vpřed.",
+why:"Nejintenzivnější horizontální reaktivní cvik. Učí tělo přeměnit energii z dopadu v odraz dopředu – podobně jako první kroky po startu.",
+steps:["Stoupni si na okraj nízké bedny.","Krokem z ní ‚spadni‘ (neodrážej se nahoru).","Po dopadu se okamžitě odraz co nejdál vpřed, paže švihnou dopředu.","Dopadni do podřepu a zastav se."],
+br:"Výdech při odrazu.",err:["Moc vysoká bedna – dlouhý kontakt","Seskok s odrazem nahoru","Zařazení v únavě nebo po sprintech","Tvrdý dopad na paty"],
+dose:"2–3×2–3",rest:"2–3 min",rir:"Krátký kontakt a vzdálenost",
+easy:"Seskok do zastavení (dopad bez odrazu), drop jump (P11)",hard:"Seskok do skoku dalekého a 5 m sprintu",alt:["P11","P05"],src:[]},
+
+{id:"P20",cz:"Jednonohý výskok na bednu",en:"Single-leg box jump",cat:"Plyometrie",area:["Dolní končetiny"],lvl:3,eq:"Pevná bedna 20–40 cm",per:"Únor–duben",
+mp:"Kvadriceps, hýždě",ms:"Lýtko, stabilizátory kolene a kyčle",contacts:"Odraz bez tvrdého dopadu",ready:"Zvládnutý box jump (P06) a hop & stick (P08)",
+purp:"Výbušný odraz z jedné nohy na bednu.",
+why:"Jednonohá výbušnost se šetrným dopadem – dopadá se z nízka na bednu. Dobrá cesta, jak trénovat sílu jedné nohy bez velkého zatížení šlach.",
+steps:["Stůj na jedné noze kousek před bednou.","Krátký protipohyb a výbušný odraz nahoru.","Dopadni na bednu na stejnou nohu do lehkého podřepu.","Vydrž 2 s, pak z bedny SESTUP."],
+br:"Výdech při odrazu.",err:["Příliš vysoká bedna","Koleno při dopadu padá dovnitř","Seskakování z bedny","Odraz pomocí druhé nohy"],
+dose:"2–3×3 na nohu",rest:"60–90 s",rir:"Kvalita a stabilní dopad",
+easy:"Nižší bedna, obounožný box jump (P06)",hard:"Vyšší bedna, dopad na druhou nohu",alt:["P06","P08"],src:[]},
+
+{id:"P21",cz:"Skok daleký do sprintu",en:"Broad jump into sprint",cat:"Plyometrie",area:["Dolní končetiny","Akcelerace"],lvl:2,eq:"Dráha, kužel na 10 m",per:"Březen–sezona",
+mp:"Hýždě, hamstringy, kvadricepsy",ms:"Lýtka, trup",contacts:"1 dopad + sprint",ready:"Zvládnutý skok daleký (P05) a starty (S13)",
+purp:"Skok daleký z místa a hned plynulý přechod do sprintu na 10 m.",
+why:"Propojuje výbušnost skoku s akcelerací. Učí neztratit rychlost po dopadu – podobně jako při rozběhu s výzbrojí.",
+steps:["Skok daleký z místa (P05).","Dopadni do aktivní polohy s náklonem – ne do hlubokého dřepu.","Okamžitě vyraz krátkými silnými kroky.","Sprintuj 10 m naplno, pak plynule zpomal."],
+br:"Výdech při odrazu a prvních krocích.",err:["Zastavení po dopadu","Vzpřímení hned po dopadu","Dlouhý první krok před tělo"],
+dose:"3–5×(skok + 10 m)",rest:"2–3 min",rir:"Maximální úsilí, plná pauza",
+easy:"Skok daleký + 5 m",hard:"Trojskok z místa + 10 m",alt:["P05","S13"],src:[]}
+);

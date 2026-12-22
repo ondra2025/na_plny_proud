@@ -93,7 +93,8 @@ quick:`
 
 **Úroveň I:** [[P01]] [[P02]] [[P03]] [[P04]] [[P12]] [[P14]]
 **Úroveň II:** [[P05]] [[P06]] [[P07]] [[P08]] [[P13]]
-**Úroveň III:** [[P09]] [[P10]] [[P11]]
+**Úroveň III:** [[P09]] [[P10]] [[P11]] [[P15]] [[P16]] [[P17]] [[P18]] [[P19]] [[P20]]
+**Propojení se sprintem:** [[P21]]
 `,
 deep:`
 ## Co je plyometrie
@@ -116,8 +117,9 @@ Při sprintu nemáš čas „rozjíždět“ sílu. Kontakt trvá desetiny sekun
 ## Směry a typy
 - **Vertikální** – výskoky ([[P04]], [[P06]]).
 - **Horizontální** – skok daleký, bounding ([[P05]], [[P09]]) – pro akceleraci nejdůležitější.
-- **Reaktivní** – co nejkratší kontakt ([[P02]], [[P10]], [[P11]]).
-- **Jednonohá a laterální** – stabilita kolene a pánve ([[P07]], [[P08]]).
+- **Reaktivní** – co nejkratší kontakt ([[P02]], [[P10]], [[P11]], [[P15]]).
+- **Jednonohá a laterální** – stabilita kolene a pánve ([[P07]], [[P08]], [[P17]], [[P18]], [[P20]]).
+- **Horizontální v sérii** – navazující odrazy vpřed ([[P16]], [[P19]], [[P21]]).
 
 ## Dopad a odraz – mechanika
 - Dopad **tichý**, přes přední část chodidla na celé chodidlo.
@@ -144,7 +146,7 @@ Zvyšuj vždy jen jednu věc: počet, výšku, rychlost nebo jednonohou variantu
 - Bolest Achillovky nebo pod kolenem = pauza od skoků a víc pomalé síly lýtek.
 
 ## Hotové jednotky
-{{WO:PLY-01}} · {{WO:PLY-02}} · {{WO:PLY-03}} · {{WO:PLY-04}} · {{WO:PLY-05}} · {{WO:PLY-06}}
+{{WO:PLY-01}} · {{WO:PLY-02}} · {{WO:PLY-03}} · {{WO:PLY-04}} · {{WO:PLY-07}} · {{WO:PLY-05}} · {{WO:PLY-06}}
 `,
 sources:`
 - Markovic G (2007). Does plyometric training improve vertical jump height? A meta-analytical review. *British Journal of Sports Medicine* 41: 349–355.

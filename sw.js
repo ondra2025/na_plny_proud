@@ -1,4 +1,4 @@
-const V="npp-v3";
+const V="npp-v8";
 const FILES=["./","index.html","styles.css","app.js","manifest.webmanifest","sources.js","ex_strength.js","ex_plyo.js","ex_sprint.js","ex_mob.js","workouts.js","season.js","guide1.js","guide2.js","figure.js","poses.js","icon-192.png","icon-512.png","icon-180.png","logo.svg"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)));self.skipWaiting();});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))));self.clients.claim();});

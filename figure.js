@@ -33,7 +33,7 @@ function joints(p){
   return J;
 }
 function mix(a,b,k){ const o={}; for(const key in a){ const x=a[key], y=b[key]; if(typeof x==="number"&&typeof y==="number") o[key]=lerp(x,y,k); else if(x&&typeof x==="object"&&!Array.isArray(x)) o[key]=mix(x,y||x,k); else o[key]=k<.5?x:(y===undefined?x:y); } for(const key in b) if(!(key in o)) o[key]=b[key]; return o; }
-const col={near:"#1F3D2B",far:"#7E9B86",skin:"#1F3D2B",prop:"#2B2D2F",acc:"#D9822B",gr:"#CFC6B0",fix:"#B9AE95"};
+const col={near:"#0D2A8A",far:"#93ADE6",skin:"#0D2A8A",prop:"#111318",acc:"#1FB3E0",gr:"#C4D0E4",fix:"#A9B8D2"};
 function seg(a,b,c,w){ return `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`; }
 function prop(pr,J,J0){
   const at=k=>J[k]; let s="";
@@ -44,8 +44,8 @@ function prop(pr,J,J0){
   else if(P==="kb"){ const c=at(pr.at||"W"); s+=`<circle cx="${c[0]}" cy="${c[1]+10}" r="9" fill="${col.prop}"/><path d="M${c[0]-5} ${c[1]+4} Q${c[0]} ${c[1]-5} ${c[0]+5} ${c[1]+4}" stroke="${col.prop}" stroke-width="3" fill="none"/>`; }
   else if(P==="ball"){ const c=at(pr.at||"W"); s+=`<circle cx="${c[0]+(pr.ox||0)}" cy="${c[1]+(pr.oy||0)}" r="${pr.r||10}" fill="${col.acc}"/>`; }
   else if(P==="bench"||P==="box"){ let x,y; if(pr.under){ const c=J0[pr.under]; x=c[0]+(pr.ox||0); y=c[1]+(pr.oy!=null?pr.oy:(pr.under==="S"?6:pr.under.startsWith("K")?6:2)); } else { x=pr.x; y=GY-pr.h; }
-    const w=pr.w||(P==="bench"?70:46); s+=`<rect x="${x-w/2}" y="${y}" width="${w}" height="${GY-y}" rx="4" fill="${P==="bench"?"#D8CDB4":"#E5DCC6"}" stroke="${col.fix}" stroke-width="2"/>`; }
-  else if(P==="wall"){ s+=`<rect x="${pr.x}" y="14" width="10" height="${GY-14}" fill="#E5DCC6" stroke="${col.fix}" stroke-width="2"/>`; }
+    const w=pr.w||(P==="bench"?70:46); s+=`<rect x="${x-w/2}" y="${y}" width="${w}" height="${GY-y}" rx="4" fill="${P==="bench"?"#C9D5EA":"#DCE5F4"}" stroke="${col.fix}" stroke-width="2"/>`; }
+  else if(P==="wall"){ s+=`<rect x="${pr.x}" y="14" width="10" height="${GY-14}" fill="#DCE5F4" stroke="${col.fix}" stroke-width="2"/>`; }
   else if(P==="band"){ const a=at(pr.a), b=pr.b?at(pr.b):[pr.bx,pr.by]; s+=`<path d="M${a[0]} ${a[1]} L${b[0]} ${b[1]}" stroke="${col.acc}" stroke-width="3" stroke-dasharray="${pr.dash||""}" fill="none"/>`; }
   else if(P==="cable"){ const a=at(pr.at||"W"); s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${pr.x}" y2="${pr.y}" stroke="${col.prop}" stroke-width="2"/><rect x="${pr.x-4}" y="${pr.y-4}" width="8" height="8" fill="${col.prop}"/>`; }
   else if(P==="roller"){ const c=J0[pr.under]?J[pr.under]:[0,0]; s+=`<circle cx="${c[0]+(pr.ox||0)}" cy="${GY-9}" r="9" fill="${col.acc}" opacity=".85"/>`; }
@@ -53,7 +53,7 @@ function prop(pr,J,J0){
   else if(P==="hurdle"){ s+=`<path d="M${pr.x-12} ${GY} L${pr.x-12} ${GY-(pr.h||22)} L${pr.x+12} ${GY-(pr.h||22)} L${pr.x+12} ${GY}" stroke="${col.acc}" stroke-width="3" fill="none"/>`; }
   else if(P==="cone"){ s+=`<path d="M${pr.x-7} ${GY} L${pr.x} ${GY-16} L${pr.x+7} ${GY}Z" fill="${col.acc}"/>`; }
   else if(P==="sled"){ const a=at("H"); s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${pr.x}" y2="${GY-10}" stroke="${col.prop}" stroke-width="2"/><rect x="${pr.x-26}" y="${GY-14}" width="28" height="14" rx="3" fill="${col.prop}"/>`; }
-  else if(P==="hill"){ s+=`<path d="M0 ${GY+12} L${W} ${GY-30} L${W} ${H} L0 ${H}Z" fill="#E5DCC6"/>`; }
+  else if(P==="hill"){ s+=`<path d="M0 ${GY+12} L${W} ${GY-30} L${W} ${H} L0 ${H}Z" fill="#DCE5F4"/>`; }
   else if(P==="arrow"){ const a=pr.from?at(pr.from):[pr.x1,pr.y1]; const b=[a[0]+pr.dx,a[1]+pr.dy]; s+=`<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="${col.acc}"/></marker></defs><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col.acc}" stroke-width="2.5" stroke-dasharray="4 3" marker-end="url(#ah)"/>`; }
   else if(P==="partner"){ const a=at(pr.at||"A"); s+=`<circle cx="${a[0]-14}" cy="${a[1]-4}" r="6" fill="${col.far}"/>`; }
   return s;
@@ -80,7 +80,7 @@ function frame(def,i,k){
   return draw(p,J0,def.p);
 }
 window.FIGURE={
-  svg(def,i,k){ return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><line x1="6" y1="${GY+1}" x2="${W-6}" y2="${GY+1}" stroke="${col.gr}" stroke-width="3" stroke-linecap="round"/><g transform="translate(${W/2+(def.cx||0)} 0)">${frame(def,i,k)}</g></svg>`; },
+  svg(def,i,k,crop){ return `<svg viewBox="${crop?"22 52 196 168":"0 0 "+W+" "+H}" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><line x1="6" y1="${GY+1}" x2="${W-6}" y2="${GY+1}" stroke="${col.gr}" stroke-width="3" stroke-linecap="round"/><g transform="translate(${W/2+(def.cx||0)} 0)">${frame(def,i,k)}</g></svg>`; },
   animate(el,def){ let t=0, raf; const tick=()=>{ t+=0.012; const ph=(Math.sin(t*Math.PI)+1)/2; const k=ph<.08?0:ph>.92?1:(ph-.08)/.84; el.innerHTML=FIGURE.svg(def,null,1-k); raf=requestAnimationFrame(tick); }; tick(); return ()=>cancelAnimationFrame(raf); }
 };
 })();
